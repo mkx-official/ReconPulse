@@ -51,8 +51,8 @@ Enter a domain and ReconPulse runs four defensive modules in parallel, streams t
 Requires Python 3.10+ and Node.js 18+.
 
 ```bash
-git clone https://github.com/mkx-official/web-recon-scanner.git
-cd web-recon-scanner
+git clone https://github.com/mkx-official/ReconPulse.git
+cd ReconPulse
 
 # backend
 python3 -m venv .venv && source .venv/bin/activate     # Windows: .venv\Scripts\activate
