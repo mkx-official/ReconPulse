@@ -1,5 +1,14 @@
 __pycache__/
 *.pyc
+.venv/
+venv/
+.pytest_cache/
+node_modules/
+frontend/dist/
+.env
 report.html
 report.json
-.venv/
+reports/*
+!reports/.gitkeep
+!reports/sample-report-example.com.html
+.DS_Store
